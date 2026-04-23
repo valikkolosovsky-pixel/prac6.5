@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Додавання чисел</title>
+</head>
+<body>
+
+    <h3>Програма для знаходження суми</h3>
+
+    <form name="calcForm">
+        Введіть перше число: <br>
+        <input type="text" id="num1"> <br><br>
+
+        Введіть друге число: <br>
+        <input type="text" id="num2"> <br><br>
+
+        Результат: <br>
+        <input type="text" id="result" readonly> <br><br>
+
+        <input type="button" value="Порахувати" onclick="runSum()">
+    </form>
+
+    <script>
+        function runSum() {
+            // Отримуємо значення
+            var a = document.getElementById('num1').value;
+            var b = document.getElementById('num2').value;
+
+            // Перетворюємо в числа та додаємо
+            var suma = Number(a) + Number(b);
+
+            // Виводимо в поле
+            document.getElementById('result').value = suma;
+
+            // Виводимо вікно
+            alert("Сума дорівнює: " + suma);
+        }
+    </script>
+
+</body>
+</html>
